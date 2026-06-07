@@ -1,0 +1,26 @@
+# タスクリスト
+
+- [ ] **Phase 1: プロトタイプ構築 (MVP)**
+    - [x] プロジェクト構造のセットアップ (`agent.py`, `nodes.py`, `states.py`作成)
+    - [x] `states.py`: エージェントの状態定義 (StateGraph)
+    - [x] `nodes.py`: 基本ノード実装 (Planner, Researcher, Writer)
+    - [x] `agent.py`: LangGraphのワークフロー定義と実行エントリポイント
+    - [x] 動作確認: 基本的な「計画→調査→執筆」フローの疎通確認
+- [/] **Phase 2: ロジック強化 (Refinement Loop)**
+    - [x] Reviewerノードの実装
+    - [x] `nodes.py`: 修正ループ (Reflexion) のロジック追加
+    - [x] `prompts.py`: 各役割用プロンプトの最適化
+- [x] **Phase 3: ツール拡張とUI**
+    - [x] Searchツールの連携 (Tavily等)
+    - [ ] Streamlit/Gradioによる簡易UI作成 (Optional)
+- [x] **Phase 4: 環境構築 (Docker)**
+    - [x] `Dockerfile`作成
+    - [x] `docker-compose.yml`作成
+    - [x] `.dockerignore`作成
+- [x] **Phase 5: GitHubへのデプロイ**
+    - [x] リポジトリ `scigen-v2` 作成
+    - [x] 全ファイルのアップロード
+    - [x] `README.md`作成 (GitHub上)
+- [x] **Phase 6: プロジェクト移行**
+    - [x] 適切なディレクトリへの移動 (`~/github/scigen-v2`)
+    - [x] 仮想環境の再構築 (動作確認済み)

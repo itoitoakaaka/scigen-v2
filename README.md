@@ -9,9 +9,10 @@ Research logic reinforcement agent using LangGraph.
 ```bash
 # 1. Clone the repository
 git clone https://github.com/itoitoakaaka/scigen-v2.git
+cd scigen-v2
 
 # 2. Setup environment variables
-cp .env.example .env  # APIキーを設定
+cp .env.example .env  # .envを開き，OPENAI_API_KEYとTAVILY_API_KEYを設定
 
 # 3. Run with Docker
 docker-compose up --build
